@@ -56,26 +56,31 @@ pub fn set_rng_hook(hook: fn(&mut [u8]) -> Result<(), &'static str>) {
 /// boot with no entropy). Without `std`, panics if no hook has been installed
 /// via [`set_rng_hook`] or if the hook returns an error.
 pub fn random_bytes(len: usize) -> Vec<u8> {
-    if len == 0 {
-        return Vec::new();
+    // `out` is built only from bytes a CSPRNG has just written. The stack
+    // chunk is scratch space for that call; it is not the returned value.
+    let mut out = Vec::with_capacity(len);
+    let mut remaining = len;
+    while remaining > 0 {
+        let mut chunk = [0u8; 32];
+        let n = remaining.min(chunk.len());
+        #[cfg(feature = "std")]
+        {
+            // OS CSPRNG failure is unrecoverable (no entropy source available).
+            // The whole chunk is filled; only the prefix this call still needs
+            // is kept.
+            getrandom::getrandom(&mut chunk).expect("OS random number generator failed");
+        }
+        #[cfg(not(feature = "std"))]
+        {
+            let hook = hook::get().expect(
+                "no RNG hook installed; call bsv::primitives::random::set_rng_hook before random_bytes",
+            );
+            hook(&mut chunk).expect("RNG hook failed");
+        }
+        out.extend_from_slice(&chunk[..n]);
+        remaining -= n;
     }
-    let mut buf = alloc::vec![0u8; len];
-    fill_random(&mut buf);
-    buf
-}
-
-#[cfg(feature = "std")]
-fn fill_random(buf: &mut [u8]) {
-    // OS CSPRNG failure is unrecoverable (no entropy source available).
-    getrandom::getrandom(buf).expect("OS random number generator failed");
-}
-
-#[cfg(not(feature = "std"))]
-fn fill_random(buf: &mut [u8]) {
-    let hook = hook::get().expect(
-        "no RNG hook installed; call bsv::primitives::random::set_rng_hook before random_bytes",
-    );
-    hook(buf).expect("RNG hook failed");
+    out
 }
 
 #[cfg(all(test, feature = "std"))]

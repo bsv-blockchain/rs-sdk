@@ -17,7 +17,7 @@ use crate::wallet::interfaces::{Certificate, WalletInterface};
 /// The keyring maps field names to base64-encoded encrypted symmetric keys.
 /// When decrypted with the verifier's wallet, each key can decrypt the
 /// corresponding encrypted field value in the certificate.
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, PartialEq)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 #[cfg_attr(feature = "serde", serde(rename_all = "camelCase"))]
 pub struct VerifiableCertificate {
