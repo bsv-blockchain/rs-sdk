@@ -2280,10 +2280,19 @@ mod tests {
         .await
         .expect("initialRequest dispatch timed out");
 
+        // The handshake posts before the spawned listener sends
+        // `certificateResponse`. Wait for that message, not the first POST.
         let requests = tokio::time::timeout(Duration::from_secs(2), async {
             loop {
                 let requests = server.received_requests().await.unwrap_or_default();
-                if !requests.is_empty() {
+                let saw_certificate_response = requests.iter().any(|request| {
+                    serde_json::from_slice::<AuthMessage>(&request.body)
+                        .ok()
+                        .is_some_and(|message| {
+                            message.message_type == MessageType::CertificateResponse
+                        })
+                });
+                if saw_certificate_response {
                     break requests;
                 }
                 tokio::task::yield_now().await;
