@@ -707,7 +707,13 @@ impl SerialNumber {
 }
 
 /// A certificate in the wallet.
-#[derive(Clone, Debug)]
+///
+/// `PartialEq` compares `fields` as an `IndexMap`, so two certificates holding
+/// the same key-value pairs in different insertion order are NOT equal. That is
+/// deliberate: signed certificate fields are re-serialised in insertion order to
+/// reproduce the sender's signed bytes, so order-bearing inequality matches the
+/// thing the signature actually covers.
+#[derive(Clone, Debug, PartialEq)]
 #[cfg_attr(feature = "serde", derive(serde::Serialize, serde::Deserialize))]
 #[cfg_attr(feature = "serde", serde(rename_all = "camelCase"))]
 pub struct Certificate {

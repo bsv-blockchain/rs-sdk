@@ -1,0 +1,913 @@
+{
+  "generator": {
+    "package": "@bsv/sdk",
+    "version": "4.1.1",
+    "module": "src/totp/totp.ts",
+    "deterministic": true
+  },
+  "cases": [
+    {
+      "name": "gen-SHA-1-59-d2",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "82",
+      "secure": "82"
+    },
+    {
+      "name": "gen-SHA-1-59-d6",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "287082",
+      "secure": "287082"
+    },
+    {
+      "name": "gen-SHA-1-59-d8",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "94287082",
+      "secure": "94287082"
+    },
+    {
+      "name": "gen-SHA-1-1111111109-d2",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "04",
+      "secure": "04"
+    },
+    {
+      "name": "gen-SHA-1-1111111109-d6",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "081804",
+      "secure": "081804"
+    },
+    {
+      "name": "gen-SHA-1-1111111109-d8",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "07081804",
+      "secure": "07081804"
+    },
+    {
+      "name": "gen-SHA-1-1111111111-d2",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "71",
+      "secure": "71"
+    },
+    {
+      "name": "gen-SHA-1-1111111111-d6",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "050471",
+      "secure": "050471"
+    },
+    {
+      "name": "gen-SHA-1-1111111111-d8",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "14050471",
+      "secure": "14050471"
+    },
+    {
+      "name": "gen-SHA-1-1234567890-d2",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "24",
+      "secure": "24"
+    },
+    {
+      "name": "gen-SHA-1-1234567890-d6",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "005924",
+      "secure": "005924"
+    },
+    {
+      "name": "gen-SHA-1-1234567890-d8",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "89005924",
+      "secure": "89005924"
+    },
+    {
+      "name": "gen-SHA-1-2000000000-d2",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "37",
+      "secure": "37"
+    },
+    {
+      "name": "gen-SHA-1-2000000000-d6",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "279037",
+      "secure": "279037"
+    },
+    {
+      "name": "gen-SHA-1-2000000000-d8",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "69279037",
+      "secure": "69279037"
+    },
+    {
+      "name": "gen-SHA-1-20000000000-d2",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "30",
+      "secure": "30"
+    },
+    {
+      "name": "gen-SHA-1-20000000000-d6",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "353130",
+      "secure": "353130"
+    },
+    {
+      "name": "gen-SHA-1-20000000000-d8",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "65353130",
+      "secure": "65353130"
+    },
+    {
+      "name": "gen-SHA-256-59-d2",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "46",
+      "secure": "46"
+    },
+    {
+      "name": "gen-SHA-256-59-d6",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "119246",
+      "secure": "119246"
+    },
+    {
+      "name": "gen-SHA-256-59-d8",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "46119246",
+      "secure": "46119246"
+    },
+    {
+      "name": "gen-SHA-256-1111111109-d2",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "74",
+      "secure": "74"
+    },
+    {
+      "name": "gen-SHA-256-1111111109-d6",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "084774",
+      "secure": "084774"
+    },
+    {
+      "name": "gen-SHA-256-1111111109-d8",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "68084774",
+      "secure": "68084774"
+    },
+    {
+      "name": "gen-SHA-256-1111111111-d2",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "74",
+      "secure": "74"
+    },
+    {
+      "name": "gen-SHA-256-1111111111-d6",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "062674",
+      "secure": "062674"
+    },
+    {
+      "name": "gen-SHA-256-1111111111-d8",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "67062674",
+      "secure": "67062674"
+    },
+    {
+      "name": "gen-SHA-256-1234567890-d2",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "24",
+      "secure": "24"
+    },
+    {
+      "name": "gen-SHA-256-1234567890-d6",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "819424",
+      "secure": "819424"
+    },
+    {
+      "name": "gen-SHA-256-1234567890-d8",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "91819424",
+      "secure": "91819424"
+    },
+    {
+      "name": "gen-SHA-256-2000000000-d2",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "25",
+      "secure": "25"
+    },
+    {
+      "name": "gen-SHA-256-2000000000-d6",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "698825",
+      "secure": "698825"
+    },
+    {
+      "name": "gen-SHA-256-2000000000-d8",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "90698825",
+      "secure": "90698825"
+    },
+    {
+      "name": "gen-SHA-256-20000000000-d2",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "06",
+      "secure": "06"
+    },
+    {
+      "name": "gen-SHA-256-20000000000-d6",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "737706",
+      "secure": "737706"
+    },
+    {
+      "name": "gen-SHA-256-20000000000-d8",
+      "secret": "ascii32",
+      "algorithm": "SHA-256",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "77737706",
+      "secure": "77737706"
+    },
+    {
+      "name": "gen-SHA-512-59-d2",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "36",
+      "secure": "36"
+    },
+    {
+      "name": "gen-SHA-512-59-d6",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "693936",
+      "secure": "693936"
+    },
+    {
+      "name": "gen-SHA-512-59-d8",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 59000,
+      "legacy": "90693936",
+      "secure": "90693936"
+    },
+    {
+      "name": "gen-SHA-512-1111111109-d2",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "01",
+      "secure": "01"
+    },
+    {
+      "name": "gen-SHA-512-1111111109-d6",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "091201",
+      "secure": "091201"
+    },
+    {
+      "name": "gen-SHA-512-1111111109-d8",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1111111109000,
+      "legacy": "25091201",
+      "secure": "25091201"
+    },
+    {
+      "name": "gen-SHA-512-1111111111-d2",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "26",
+      "secure": "26"
+    },
+    {
+      "name": "gen-SHA-512-1111111111-d6",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "943326",
+      "secure": "943326"
+    },
+    {
+      "name": "gen-SHA-512-1111111111-d8",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1111111111000,
+      "legacy": "99943326",
+      "secure": "99943326"
+    },
+    {
+      "name": "gen-SHA-512-1234567890-d2",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "16",
+      "secure": "16"
+    },
+    {
+      "name": "gen-SHA-512-1234567890-d6",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "441116",
+      "secure": "441116"
+    },
+    {
+      "name": "gen-SHA-512-1234567890-d8",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 1234567890000,
+      "legacy": "93441116",
+      "secure": "93441116"
+    },
+    {
+      "name": "gen-SHA-512-2000000000-d2",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "01",
+      "secure": "01"
+    },
+    {
+      "name": "gen-SHA-512-2000000000-d6",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "618901",
+      "secure": "618901"
+    },
+    {
+      "name": "gen-SHA-512-2000000000-d8",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 2000000000000,
+      "legacy": "38618901",
+      "secure": "38618901"
+    },
+    {
+      "name": "gen-SHA-512-20000000000-d2",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 2,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "26",
+      "secure": "26"
+    },
+    {
+      "name": "gen-SHA-512-20000000000-d6",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 6,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "863826",
+      "secure": "863826"
+    },
+    {
+      "name": "gen-SHA-512-20000000000-d8",
+      "secret": "ascii64",
+      "algorithm": "SHA-512",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 20000000000000,
+      "legacy": "47863826",
+      "secure": "47863826"
+    },
+    {
+      "name": "legacy-unpadded-short-value",
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "digits": 8,
+      "period": 30,
+      "timestamp": 17400000,
+      "legacy": "591651",
+      "secure": "00591651",
+      "note": "legacy keeps the truncated value unpadded; secure zero-pads to 8"
+    }
+  ],
+  "validate": [
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew0-current",
+      "passcode": "94287082",
+      "skew": 0,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew0-minus-one",
+      "passcode": "84755224",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew0-plus-one",
+      "passcode": "37359152",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew0-far",
+      "passcode": "43481090",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew0-wrong",
+      "passcode": "00000000",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew1-current",
+      "passcode": "94287082",
+      "skew": 1,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew1-minus-one",
+      "passcode": "84755224",
+      "skew": 1,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew1-plus-one",
+      "passcode": "37359152",
+      "skew": 1,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew1-far",
+      "passcode": "43481090",
+      "skew": 1,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew1-wrong",
+      "passcode": "00000000",
+      "skew": 1,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew2-current",
+      "passcode": "94287082",
+      "skew": 2,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew2-minus-one",
+      "passcode": "84755224",
+      "skew": 2,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew2-plus-one",
+      "passcode": "37359152",
+      "skew": 2,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew2-far",
+      "passcode": "43481090",
+      "skew": 2,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew2-wrong",
+      "passcode": "00000000",
+      "skew": 2,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew5-current",
+      "passcode": "94287082",
+      "skew": 5,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew5-minus-one",
+      "passcode": "84755224",
+      "skew": 5,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew5-plus-one",
+      "passcode": "37359152",
+      "skew": 5,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew5-far",
+      "passcode": "43481090",
+      "skew": 5,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 8,
+      "name": "skew5-wrong",
+      "passcode": "00000000",
+      "skew": 5,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-plain",
+      "passcode": "287082",
+      "skew": 0,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-leading-space",
+      "passcode": " 287082",
+      "skew": 0,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-trailing-newline",
+      "passcode": "287082\n",
+      "skew": 0,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-both",
+      "passcode": "  287082  ",
+      "skew": 0,
+      "expect": true
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-too-short",
+      "passcode": "28708",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-too-long",
+      "passcode": "2870827",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-empty",
+      "passcode": "",
+      "skew": 0,
+      "expect": false
+    },
+    {
+      "secret": "ascii20",
+      "algorithm": "SHA-1",
+      "timestamp": 59000,
+      "digits": 6,
+      "name": "trim-non-digit",
+      "passcode": "abcdef",
+      "skew": 0,
+      "expect": false
+    }
+  ],
+  "throws": [
+    {
+      "name": "digits-zero",
+      "threw": true,
+      "errorType": "RangeError",
+      "message": "TOTP digits must be an integer between 1 and 10."
+    },
+    {
+      "name": "digits-eleven",
+      "threw": true,
+      "errorType": "RangeError",
+      "message": "TOTP digits must be an integer between 1 and 10."
+    },
+    {
+      "name": "period-zero",
+      "threw": true,
+      "errorType": "RangeError",
+      "message": "TOTP period must be an integer between 1 and 86400 seconds."
+    },
+    {
+      "name": "period-over-max",
+      "threw": true,
+      "errorType": "RangeError",
+      "message": "TOTP period must be an integer between 1 and 86400 seconds."
+    },
+    {
+      "name": "skew-over-max",
+      "threw": true,
+      "errorType": "RangeError",
+      "message": "TOTP skew must be an integer between 0 and 100."
+    },
+    {
+      "name": "empty-secret",
+      "threw": true,
+      "errorType": "RangeError",
+      "message": "TOTP secret must contain between 1 and 1024 bytes."
+    },
+    {
+      "name": "unknown-algorithm",
+      "threw": true,
+      "errorType": "TypeError",
+      "message": "TOTP algorithm must be SHA-1, SHA-256, or SHA-512."
+    }
+  ],
+  "bounds": {
+    "digits-zero": {
+      "min": 1,
+      "max": 10
+    },
+    "digits-eleven": {
+      "min": 1,
+      "max": 10
+    },
+    "period-zero": {
+      "min": 1,
+      "max": 86400
+    },
+    "period-over-max": {
+      "min": 1,
+      "max": 86400
+    },
+    "skew-over-max": {
+      "min": 0,
+      "max": 100
+    },
+    "empty-secret": {
+      "min": 1,
+      "max": 1024
+    }
+  }
+}

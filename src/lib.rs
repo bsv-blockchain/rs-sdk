@@ -25,12 +25,16 @@
 //!   BSM (Bitcoin Signed Message), and ECIES encryption.
 //! - [`services`] -- Overlay network services: lookup resolution, topic
 //!   broadcasting, identity management, and admin token templates.
+//! - [`totp`] -- Time-based One-Time Passwords (RFC 6238) over HMAC-SHA1,
+//!   SHA-256, and SHA-512, with the reference's legacy two-digit and secure
+//!   six-digit conventions.
 
 pub mod auth;
 pub mod compat;
 pub mod primitives;
 pub mod script;
 pub mod services;
+pub mod totp;
 pub mod transaction;
 pub mod wallet;
 

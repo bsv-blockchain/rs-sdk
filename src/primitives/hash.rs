@@ -574,6 +574,11 @@ fn sha512_wrapper(data: &[u8]) -> [u8; 64] {
     sha512(data)
 }
 
+/// Wrapper to adapt sha1 signature for HMAC usage.
+fn sha1_wrapper(data: &[u8]) -> [u8; 20] {
+    sha1(data)
+}
+
 /// Compute HMAC-SHA256.
 pub fn sha256_hmac(key: &[u8], data: &[u8]) -> [u8; 32] {
     hmac::<64, 32>(key, data, sha256_wrapper)
@@ -582,6 +587,16 @@ pub fn sha256_hmac(key: &[u8], data: &[u8]) -> [u8; 32] {
 /// Compute HMAC-SHA512.
 pub fn sha512_hmac(key: &[u8], data: &[u8]) -> [u8; 64] {
     hmac::<128, 64>(key, data, sha512_wrapper)
+}
+
+/// Compute HMAC-SHA1.
+///
+/// SHA-1 keeps a 64-byte block and a 20-byte digest, matching RFC 2104. This
+/// is the default HMAC primitive for TOTP (RFC 6238), so the `sha1_wrapper`
+/// exists to reach the generic `hmac` construction without duplicating the
+/// key-pad logic.
+pub fn sha1_hmac(key: &[u8], data: &[u8]) -> [u8; 20] {
+    hmac::<64, 20>(key, data, sha1_wrapper)
 }
 
 // ============================================================================
